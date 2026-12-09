@@ -15,42 +15,42 @@ I'm [Treevel](https://flowcv.com/resume/pe848csjrg), a senior engineer in [104](
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-PHP                      4 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   25.93 % 
-JavaScript               4 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   24.99 % 
-YAML                     2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-JSON                     1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
-sh                       1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+PHP                      3 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   29.55 % 
+JavaScript               1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
+JSON                     1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
+Astro                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+YAML                     53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 21 mins      ██████████████░░░░░░░░░░░   54.67 % 
-VS Code                  7 hrs 21 mins       ██████████░░░░░░░░░░░░░░░   38.83 % 
-Zsh                      1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Claude Code              7 hrs 54 mins       █████████████████░░░░░░░░   66.50 % 
+VS Code                  3 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   28.16 % 
+Zsh                      38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
 
 💻 Operating System: 
-Mac                      18 hrs 56 mins      █████████████████████████   100.00 % 
+Mac                      11 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 6 mins (63.93%)
+⏱ AI Coding Time: 9 hrs 7 mins (76.8%)
 
-✍️ 8,295 lines written by AI, 771 lines written by hand (91.5% AI-written)
+✍️ 6,910 lines written by AI, 469 lines written by hand (93.64% AI-written)
 
-🔤 7,581,338 Input Tokens, 1,981,282 Output Tokens
+🔤 5,529,020 Input Tokens, 1,288,043 Output Tokens
 
-💵 $297.66 Estimated AI Cost This Week
+💵 $179.39 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 345 AI Prompts
+🧠 28 AI Sessions, 211 AI Prompts
 
-Opus                     9,209 lines         █████████████████████████   100.00 % 
+Opus                     7,684 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.5% of written lines came from AI
-📄 Detailed Prompter — average 857 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 16.9% of changed lines were hand-edited
+🤖 AI-Driven — 93.64% of written lines came from AI
+📄 Detailed Prompter — average 1,107 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 7.4% of changed lines were hand-edited
 ```
 
 

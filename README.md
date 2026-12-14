@@ -7,7 +7,7 @@ I'm [Treevel](https://flowcv.com/resume/pe848csjrg), a senior engineer in [104](
 ## My weekly coding report
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-344%20hrs%2059%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-347%20hrs%2011%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -15,41 +15,41 @@ I'm [Treevel](https://flowcv.com/resume/pe848csjrg), a senior engineer in [104](
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-PHP                      5 hrs 23 mins       ███████████████████░░░░░░   76.09 % 
-JSON                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-JavaScript               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-Vue                      12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
-YAML                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+PHP                      5 hrs 23 mins       ██████████████░░░░░░░░░░░   57.56 % 
+Astro                    1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+JSON                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
+JavaScript               21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+TypeScript               19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 50 mins       █████████████████░░░░░░░░   68.46 % 
-Claude Code              2 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   29.13 % 
-Zsh                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+VS Code                  5 hrs 3 mins        ██████████████░░░░░░░░░░░   54.02 % 
+Claude Code              4 hrs 7 mins        ███████████░░░░░░░░░░░░░░   44.16 % 
+Zsh                      10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 
 💻 Operating System: 
-Mac                      7 hrs 4 mins        █████████████████████████   100.00 % 
+Mac                      9 hrs 21 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 41 mins (37.94%)
+⏱ AI Coding Time: 4 hrs 53 mins (52.26%)
 
-✍️ 1,518 lines written by AI, 174 lines written by hand (89.72% AI-written)
+✍️ 2,131 lines written by AI, 178 lines written by hand (92.29% AI-written)
 
-🔤 1,188,015 Input Tokens, 280,488 Output Tokens
+🔤 1,830,184 Input Tokens, 496,121 Output Tokens
 
-💵 $50.66 Estimated AI Cost This Week
+💵 $106.74 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 46 AI Prompts
+🧠 10 AI Sessions, 88 AI Prompts
 
-Opus                     1,546 lines         █████████████████████████   100.00 % 
+Opus                     2,326 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 89.72% of written lines came from AI
-📚 Verbose Prompter — average 1,766 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 17.24% of changed lines were hand-edited
+🤖 AI-Driven — 92.29% of written lines came from AI
+📄 Detailed Prompter — average 935 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 12.36% of changed lines were hand-edited
 ```
 
 

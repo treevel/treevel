@@ -15,41 +15,40 @@ I'm [Treevel](https://flowcv.com/resume/pe848csjrg), a senior engineer in [104](
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-PHP                      6 hrs 48 mins       ███████████████░░░░░░░░░░   58.77 % 
-Other                    1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
-YAML                     1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
-Astro                    29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
-Java                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
+PHP                      7 hrs 21 mins       ████████████░░░░░░░░░░░░░   48.30 % 
+YAML                     4 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   27.02 % 
+Other                    1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Bash                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+Java                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 35 mins       ████████████████░░░░░░░░░   65.51 % 
-Claude Code              3 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   34.49 % 
+VS Code                  10 hrs 24 mins      █████████████████░░░░░░░░   68.35 % 
+Claude Code              4 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   31.65 % 
 
 💻 Operating System: 
-Mac                      11 hrs 35 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 34 mins (39.49%)
+⏱ AI Coding Time: 6 hrs (39.44%)
 
-✍️ 346 lines written by AI, 825 lines written by hand (29.55% AI-written)
+✍️ 448 lines written by AI, 1,098 lines written by hand (28.98% AI-written)
 
-🔤 2,589,635 Input Tokens, 409,107 Output Tokens
+🔤 3,000,457 Input Tokens, 492,728 Output Tokens
 
-💵 $60.02 Estimated AI Cost This Week
+💵 $66.87 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 91 AI Prompts
+🧠 22 AI Sessions, 126 AI Prompts
 
-Opus                     395 lines           █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     555 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 29.55% of written lines came from AI
-📄 Detailed Prompter — average 653 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 70.08% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 28.98% of written lines came from AI
+📄 Detailed Prompter — average 729 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 71.76% of changed lines were hand-edited
 ```
 
 
